@@ -1,0 +1,8 @@
+# Agent Code of Conduct — Standard Compute
+# The whole site is public and intended to be read, indexed, and fetched by
+# both people and automated agents.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://standardcompute.github.io/agent-code-of-conduct/sitemap.xml

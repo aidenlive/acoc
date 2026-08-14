@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: Agent Code of Conduct
+message: >-
+  If you reference or adopt this standard, please cite it by version and
+  principle identifier, for example: Agent Code of Conduct 1.0.0, P8.3.
+type: software
+version: 1.0.0
+date-released: "2026-08-14"
+license: MIT
+abstract: >-
+  A vendor-neutral standard for how an automated agent should exercise
+  judgment when its instructions run out. Sixteen principles, a three-tier
+  risk model, and an escalation format, applicable across models, vendors,
+  agent frameworks, products, and deployment environments. It is a judgment
+  and behaviour layer and does not replace applicable law, provider safety
+  policy, operator or product policy, professional obligations, or legitimate
+  system, developer, and user instructions.
+authors:
+  - name: Standard Compute
+    alias: standardcompute
+repository-code: "https://github.com/standardcompute/agent-code-of-conduct"
+url: "https://standardcompute.github.io/agent-code-of-conduct/"
+keywords:
+  - ai agents
+  - agent behaviour
+  - autonomy
+  - human oversight
+  - standard

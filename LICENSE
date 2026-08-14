@@ -1,0 +1,54 @@
+MIT License
+
+Copyright (c) 2026 Standard Compute
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+ADDITIONAL PERMISSION FOR AGENT CONFIGURATION
+
+Standard Compute additionally grants permission to reproduce the text of this
+standard -- in whole or in part, modified or unmodified -- inside system
+prompts, agent configurations, model context, internal policy documents, and
+comparable operational settings, without including the copyright notice and
+permission notice above.
+
+This additional permission exists because an attribution notice inside a system
+prompt serves no reader and consumes context that belongs to the operator. It
+does not apply to redistribution of this repository or of the documents as
+published works, which remains governed by the MIT terms above.
+
+Adapted versions should state that they are adapted and should not present
+themselves as the unmodified standard.
+
+---
+
+THIRD-PARTY ASSETS
+
+site/assets/fonts/dm-sans-var.woff2
+  DM Sans. Copyright 2014 The DM Sans Project Authors.
+  SIL Open Font License 1.1 -- see site/assets/fonts/OFL-DM-Sans.txt
+
+site/assets/fonts/jetbrains-mono-var.woff2
+  JetBrains Mono. Copyright 2020 The JetBrains Mono Project Authors.
+  SIL Open Font License 1.1 -- see site/assets/fonts/OFL-JetBrains-Mono.txt
+
+Both files are subsets, converted to WOFF2 and reduced to the Latin character
+set used by the site. No other third-party assets are included.

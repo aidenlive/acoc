@@ -1,0 +1,25 @@
+name: Verify
+
+# Runs on every pull request and on pushes to main. No dependencies are
+# installed; the check script uses only the Node standard library.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  consistency:
+    name: Documents and site agree
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Check consistency
+        run: node scripts/check-consistency.mjs

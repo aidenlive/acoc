@@ -1,0 +1,22 @@
+name: Site, accessibility, or editorial
+description: A problem with the website, a broken link, or wording that is imprecise.
+labels: ["site"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: URL, file path, or section.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Browser, assistive technology, screen size — where relevant.

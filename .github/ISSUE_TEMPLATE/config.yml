@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Behaviour of a specific agent or model
+    url: https://github.com/standardcompute/agent-code-of-conduct/blob/main/SECURITY.md
+    about: This project publishes a standard; it does not operate agents. Report behaviour to the vendor or operator of the system.
+  - name: Read the standard
+    url: https://standardcompute.github.io/agent-code-of-conduct/standard/
+    about: The canonical text, with principle and rule identifiers.
