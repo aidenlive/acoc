@@ -1,0 +1,10 @@
+# The repository has no application dependencies. This keeps the pinned
+# GitHub Actions current, which is the only supply chain it has.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    commit-message:
+      prefix: "ci"

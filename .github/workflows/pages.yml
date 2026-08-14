@@ -1,0 +1,73 @@
+name: Deploy site
+
+# Publishes site/ to GitHub Pages, together with plain-text copies of the
+# Markdown documents so they are fetchable at stable URLs.
+#
+# Enable on a fork: Settings -> Pages -> Source -> GitHub Actions.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - "*.md"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    name: Verify consistency
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: node scripts/check-consistency.mjs
+
+  build:
+    name: Assemble
+    needs: verify
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Assemble site
+        run: |
+          set -euo pipefail
+          mkdir -p _site
+          cp -R site/. _site/
+          # Canonical Markdown, served at stable URLs for agents and tooling.
+          cp AGENT_CODE_OF_CONDUCT.md _site/agent-code-of-conduct.md
+          cp AGENT.md                 _site/agent.md
+          cp PRINCIPLES.md            _site/principles.md
+          cp CONTRIBUTING.md          _site/contributing.md
+          cp CHANGELOG.md             _site/changelog.md
+          cp LICENSE                  _site/license.txt
+          touch _site/.nojekyll
+          ls -R _site | head -60
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    name: Deploy
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,42 @@
+name: A principle produces the wrong behaviour
+description: A concrete case where following the standard as written leads somewhere wrong.
+labels: ["standard", "case"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is the most useful kind of report. Be concrete: the case is what gets
+        discussed, not the proposed wording.
+  - type: input
+    id: rule
+    attributes:
+      label: Rule
+      description: Principle and rule identifier, e.g. P8.3.
+      placeholder: P8.3
+    validations:
+      required: true
+  - type: textarea
+    id: situation
+    attributes:
+      label: The situation
+      description: What is the agent doing, with what authority, in what context?
+    validations:
+      required: true
+  - type: textarea
+    id: behaviour
+    attributes:
+      label: What the rule as written produces
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: Why that is wrong
+      description: What harm, cost, or failure follows.
+    validations:
+      required: true
+  - type: textarea
+    id: alternative
+    attributes:
+      label: What should happen instead
+      description: Optional. Behaviour first; wording second.

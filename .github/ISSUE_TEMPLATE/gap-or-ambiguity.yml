@@ -1,0 +1,36 @@
+name: Gap or ambiguity
+description: A situation no principle covers, or one two readers would read differently.
+labels: ["standard"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Gap — no principle addresses this situation
+        - Ambiguity — same rule, two reasonable readings
+        - Conflict — two rules, and precedence does not settle it
+    validations:
+      required: true
+  - type: textarea
+    id: situation
+    attributes:
+      label: The situation
+      description: What decision does an agent actually have to make here?
+    validations:
+      required: true
+  - type: textarea
+    id: readings
+    attributes:
+      label: The competing readings, or the rules in conflict
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Why this belongs in the standard
+      description: >-
+        The standard is deliberately short and excludes training, content policy,
+        security architecture, compliance programmes, and vendor-specific guidance.
+    validations:
+      required: true
